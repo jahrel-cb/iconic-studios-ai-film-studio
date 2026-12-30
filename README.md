@@ -18,7 +18,7 @@ Produce realistic 25–30 minute film episodes with consistent characters, dialo
 - [Frog and Eagle (24s cartoon)](frog-and-eagle.mp4)
 - [Pirate Chef and Parrot (30s cartoon)](pirate-chef-and-parrot.mp4)
 - [Frog vs Hyenas: Snow War (68s cartoon)](frog-vs-hyenas-snow-war.mp4)
-- [Crown & Candlelight teaser (41s realistic film teaser)](crown-and-candlelight-teaser.mp4)
+- [Crown & Candlelight teaser (41s realistic film teaser)](crown-and-candlelight-teaser-1080p.mp4)
 
 ## Production pipeline
 1. Script and shot list
