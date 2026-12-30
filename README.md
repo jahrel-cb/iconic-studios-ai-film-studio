@@ -13,6 +13,13 @@ Produce realistic 25–30 minute film episodes with consistent characters, dialo
 - Measured production cost: 41 finished seconds = $2.50 GPU time
 - One 25-minute episode needs roughly 15–23 GPU-hours
 
+## Watch the proof works
+- [Father and Son (30s cartoon)](father-and-son.mp4)
+- [Frog and Eagle (24s cartoon)](frog-and-eagle.mp4)
+- [Pirate Chef and Parrot (30s cartoon)](pirate-chef-and-parrot.mp4)
+- [Frog vs Hyenas: Snow War (68s cartoon)](frog-vs-hyenas-snow-war.mp4)
+- [Crown & Candlelight teaser (41s realistic film teaser)](crown-and-candlelight-teaser.mp4)
+
 ## Production pipeline
 1. Script and shot list
 2. Character stills with locked cast, costume, light and room
